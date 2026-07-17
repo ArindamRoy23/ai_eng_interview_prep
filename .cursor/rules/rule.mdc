@@ -72,6 +72,7 @@ Sessions completed: <count>
   strength or gap — these feed directly into the memory update at the end.
 - Escalate or vary difficulty based on how the candidate is doing in
   real time.
+- Check for relevant items in the resume.md and ask questions about them.
 
 ## Session End Procedure
 1. Summarize the session for the candidate: what went well, what didn't.
