@@ -202,25 +202,7 @@ This is increasingly common in interviews and aligns with your benchmarking expe
 
 ## Phase 6 — Machine Learning (Senior Level)
 
-### Deep Learning
-
-#### Topics
-
-- Transformers
-- Attention
-- Optimization
-- Normalization
-- Distributed training
-- Mixed precision
-- LSTM
-- RNN
-- CNNs
-
-#### Resources
-
-- Stanford CS231n
-- Stanford CS25
-- *Dive Into Deep Learning*
+Deep learning fundamentals live in Phase 8. This phase is classical ML and applied ML interview topics.
 
 ### Classical ML
 
@@ -264,71 +246,93 @@ This is increasingly common in interviews and aligns with your benchmarking expe
 
 ---
 
-## Phase 8 — Core CS & Software Engineering
+## Phase 8 — Core Deep Learning
 
-**Goal:** Clear coding + system design rounds.
+**Goal:** Solid neural-network fundamentals for AI engineer interviews. Transformer/LLM architecture is covered in depth in Phase 1.
 
-### 1. Python (Advanced)
-
-#### Topics
-
-- Asyncio
-- Typing
-- Dataclasses
-- Context managers
-- Decorators
-- Generators & iterators
-- Multiprocessing vs threading
-- GIL
-- Logging
-- Pytest
-- Memory management
-- Profiling
-- Packaging
-
-#### Resources
-
-- *Fluent Python* (Luciano Ramalho)
-- ArjanCodes (YouTube)
-- mCoding (YouTube)
-
-### 2. Data Structures & Algorithms
-
-Not FAANG-level competitive programming.
-
-**Focus on:**
-
-- HashMaps
-- Arrays
-- Trees
-- Graphs
-- BFS/DFS
-- Sliding window
-- Binary search
-- Heap
-- Trie
-- Dynamic Programming (medium)
-
-#### Resources
-
-- NeetCode 150
-- AlgoMonster
-
-### 3. SQL
+### 1. Neural Network Foundations
 
 #### Topics
 
-- Query optimization
-- Indexes
-- Window functions
-- Execution plans
-- Partitioning
-- Recursive CTE
+- Perceptron and MLP
+- Forward pass
+- Activation functions (ReLU, GELU, SiLU/Swish, softmax)
+- Loss functions (cross-entropy, MSE, contrastive)
+- Universal approximation
 
 #### Resources
 
-- LeetCode SQL 50
-- *Use The Index, Luke!*
+- *Dive Into Deep Learning*
+- Karpathy: Neural Networks: Zero to Hero (micrograd)
+
+### 2. Backpropagation & Autodiff
+
+#### Topics
+
+- Chain rule and computational graphs
+- Reverse-mode autodiff
+- Vanishing and exploding gradients
+- Residual connections as a gradient-flow fix
+
+#### Resources
+
+- CS231n: Backpropagation notes
+- Karpathy micrograd
+
+### 3. Optimization
+
+#### Topics
+
+- SGD, momentum, Adam, AdamW
+- Learning rate schedules (warmup, cosine, step)
+- Gradient clipping
+- Batch size vs learning rate
+
+#### Resources
+
+- *Dive Into Deep Learning* (optimization chapter)
+
+### 4. Regularization, Normalization & Training Tricks
+
+#### Topics
+
+- Dropout, weight decay
+- BatchNorm, LayerNorm, RMSNorm
+- Initialization (Xavier, He)
+- Mixed precision (AMP, loss scaling)
+- Data augmentation
+
+#### Resources
+
+- Stanford CS231n
+- *Dive Into Deep Learning*
+
+### 5. Architectures
+
+#### Topics
+
+- CNNs (conv, pooling, receptive field)
+- RNNs, LSTM, GRU
+- Residual / skip connections
+- Transformers — pointer to Phase 1 for depth
+
+#### Resources
+
+- Stanford CS231n (CNNs)
+- Stanford CS25 (Transformers)
+
+### 6. Training Systems
+
+#### Topics
+
+- Distributed training (DDP, FSDP)
+- Data / tensor / pipeline parallelism
+- Mixed precision at scale
+
+#### Resources
+
+- PyTorch DDP / FSDP docs
+- *Dive Into Deep Learning*
 
 ---
 

@@ -11,7 +11,7 @@
 | 5 | **Evaluation** | Production AI quality; often asked |
 | 6 | **Machine Learning** | Foundation, but less central than LLMs |
 | 7 | **MLOps** | Deployment and ops |
-| 8 | **Core CS** | Python/DSA/SQL — supporting skills |
+| 8 | **Core Deep Learning** | Neural nets, backprop, optimization — foundation under LLMs |
 | 9 | **Distributed Systems** | Scale at senior level |
 | 10 | **Data Engineering** | Role-dependent |
 | 11 | **Cloud** | Infrastructure layer |
@@ -23,7 +23,6 @@
 - **RAG:** Dense/hybrid retrieval and chunking before GraphRAG
 - **Agents:** Tool calling and orchestration before A2A
 - **System design:** Enterprise chatbot, Document QA, and support bots before ChatGPT-scale
-- **ML:** Deep learning (Transformers) before classical ML
-- **Python:** Asyncio, typing, and dataclasses before GIL/profiling
+- **Core DL:** Backprop and optimization before CNNs/RNNs; Transformers deferred to Phase 1
 
 A note at the top explains the ordering rationale. Want me to add estimated time or difficulty per phase?

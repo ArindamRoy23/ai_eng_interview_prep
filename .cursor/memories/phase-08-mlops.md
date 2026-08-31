@@ -1,6 +1,6 @@
-# Phase 08 — Core CS & Software Engineering
+# Phase 08 — MLOps
 
-Goal: Clear coding + system design rounds.
+
 
 **Status:** not started
 
