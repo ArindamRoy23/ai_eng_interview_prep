@@ -10,8 +10,8 @@
 | 4 | **AI System Design** | Critical for senior interviews |
 | 5 | **Evaluation** | Production AI quality; often asked |
 | 6 | **Machine Learning** | Foundation, but less central than LLMs |
-| 7 | **MLOps** | Deployment and ops |
-| 8 | **Core Deep Learning** | Neural nets, backprop, optimization — foundation under LLMs |
+| 7 | **Core Deep Learning** | Neural nets, backprop, optimization — foundation under LLMs |
+| 8 | **MLOps** | Deployment and ops |
 | 9 | **Distributed Systems** | Scale at senior level |
 | 10 | **Data Engineering** | Role-dependent |
 | 11 | **Cloud** | Infrastructure layer |

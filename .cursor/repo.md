@@ -202,7 +202,7 @@ This is increasingly common in interviews and aligns with your benchmarking expe
 
 ## Phase 6 — Machine Learning (Senior Level)
 
-Deep learning fundamentals live in Phase 8. This phase is classical ML and applied ML interview topics.
+Deep learning fundamentals live in Phase 7. This phase is classical ML and applied ML interview topics.
 
 ### Classical ML
 
@@ -223,30 +223,7 @@ Deep learning fundamentals live in Phase 8. This phase is classical ML and appli
 
 ---
 
-## Phase 7 — MLOps
-
-#### Topics
-
-- Docker
-- Kubernetes
-- CI/CD
-- MLflow
-- Monitoring
-- Drift detection
-- Canary deployment
-- Blue/Green deployment
-- Kubeflow
-- Airflow
-- Feature stores
-
-#### Resources
-
-- Made With ML
-- Full Stack Deep Learning
-
----
-
-## Phase 8 — Core Deep Learning
+## Phase 7 — Core Deep Learning
 
 **Goal:** Solid neural-network fundamentals for AI engineer interviews. Transformer/LLM architecture is covered in depth in Phase 1.
 
@@ -333,6 +310,29 @@ Deep learning fundamentals live in Phase 8. This phase is classical ML and appli
 
 - PyTorch DDP / FSDP docs
 - *Dive Into Deep Learning*
+
+---
+
+## Phase 8 — MLOps
+
+#### Topics
+
+- Docker
+- Kubernetes
+- CI/CD
+- MLflow
+- Monitoring
+- Drift detection
+- Canary deployment
+- Blue/Green deployment
+- Kubeflow
+- Airflow
+- Feature stores
+
+#### Resources
+
+- Made With ML
+- Full Stack Deep Learning
 
 ---
 
